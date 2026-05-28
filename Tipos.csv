@@ -1,0 +1,6 @@
+Id;Nombre;Debilidad;Resistencia;Color
+1;Fuego;Agua;Planta;Rojo
+2;Agua;Eléctrico;Fuego;Azul
+3;Planta;Fuego;Agua;Verde
+4;Eléctrico;Tierra;Agua;Amarillo
+5;Psíquico;Siniestro;Lucha;Morado
